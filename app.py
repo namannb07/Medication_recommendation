@@ -68,6 +68,7 @@ st.markdown(
         }
         .warning-box {
             background: #fff3cd;
+            color:black;
             border-left: 4px solid #ffc107;
             padding: 14px 16px;
             border-radius: 6px;
